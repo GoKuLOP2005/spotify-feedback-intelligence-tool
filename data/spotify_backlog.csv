@@ -1,0 +1,9 @@
+Rank,Theme,Reviews,Avg Rating,Negative Rate,Priority Score,Priority
+1,Ads Experience,371,2.13,28.3%,0.7192,🔴 Critical
+2,Performance & Speed,590,3.56,9.7%,0.6726,🔴 Critical
+3,Premium & Pricing,554,3.21,12.5%,0.6454,🟡 High
+4,Music & Playlist Issues,365,2.35,20.8%,0.5142,🟡 High
+5,App Crashes & Bugs,317,2.56,21.1%,0.4573,🟡 High
+6,Offline & Download Issues,325,3.33,15.1%,0.3991,🟢 Monitor
+7,UI & Design Changes,403,4.16,6.7%,0.3633,🟢 Monitor
+8,Feature Requests,357,4.45,3.1%,0.2513,🟢 Monitor
